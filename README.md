@@ -1,1 +1,1 @@
-# Linxicon-espanol
+# Linxicon en español
